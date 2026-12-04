@@ -1,0 +1,1 @@
+import{v as e,x as r}from"./CmaPua4r.js";var n=r(()=>e("noReminderQuickBuy",!1)),a=r(()=>e("noReminderQuickSell",!1)),i=r(()=>e("noReminderCancelOrder",!1));export{n,a as r,i as t};
